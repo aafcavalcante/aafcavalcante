@@ -11,7 +11,7 @@
 
 ### About Me
 
-I am currently pursuing a **Bachelor's Degree in Business Administration at the Pontifical Catholic University of Goiás (PUC Goiás)**, directing my career and studies toward **Data Analytics and Engineering**.
+I am currently pursuing a **Bachelor's Degree in Computer Science at the Catholic University of Brazilia (UCB)**, directing my career and studies toward **Data Analytics and Engineering**.
 
 I combine business strategy with analytical techniques, leveraging programming, statistical, and data manipulation to transform raw datasets into actionable insights and strategic solutions. I am continuously developing practical projects focused on programming and data analysis to solve real-world problems.
 
